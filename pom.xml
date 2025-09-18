@@ -3,6 +3,23 @@
   <groupId>newproject</groupId>
   <artifactId>newproject</artifactId>
   <version>0.0.1-SNAPSHOT</version>
+   <build>
+	  <plugins>
+		<plugin>
+	        <groupId>org.apache.maven.plugins</groupId>
+	        <artifactId>maven-surefire-plugin</artifactId>
+	        <version>3.5.4</version>
+	        <configuration>
+	        <systemPropertyVariables>
+                    <env>${gridURL}</env>
+                </systemPropertyVariables>
+	          <suiteXmlFiles>
+	            <suiteXmlFile>testng.xml</suiteXmlFile>
+	          </suiteXmlFiles>
+	        </configuration>
+      </plugin>
+	  </plugins>
+  </build>
   <dependencies>
   	<dependency>
   		<groupId>org.testng</groupId>
@@ -48,6 +65,12 @@
     <groupId>com.aventstack</groupId>
     <artifactId>extentreports</artifactId>
     <version>5.1.2</version>
+</dependency>
+<!-- https://mvnrepository.com/artifact/org.apache.maven.plugins/maven-compiler-plugin -->
+<dependency>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-compiler-plugin</artifactId>
+    <version>3.14.0</version>
 </dependency>
   </dependencies>
 </project>
