@@ -1,39 +1,83 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
+    <line>
+      <![CDATA[a1]]>
+    </line>
+    <line>
+      <![CDATA[santhosh]]>
+    </line>
+    <line>
+      <![CDATA[Bangalore]]>
+    </line>
+    <line>
+      <![CDATA[--------]]>
+    </line>
+    <line>
+      <![CDATA[a2]]>
+    </line>
+    <line>
+      <![CDATA[preethu]]>
+    </line>
+    <line>
+      <![CDATA[mysuru]]>
+    </line>
+    <line>
+      <![CDATA[--------]]>
+    </line>
   </reporter-output>
-  <suite started-at="2025-09-17T20:53:37 IST" name="Suite" finished-at="2025-09-17T20:54:31 IST" duration-ms="54360">
+  <suite started-at="2025-10-08T20:28:28 IST" name="Default suite" finished-at="2025-10-08T20:28:29 IST" duration-ms="546">
     <groups>
     </groups>
-    <test started-at="2025-09-17T20:53:37 IST" name="TestGC" finished-at="2025-09-17T20:54:30 IST" duration-ms="53314">
-      <class name="day19.Demo4">
-        <test-method signature="test3(java.lang.String)[pri:0, instance:day19.Demo4@7d20d0b]" started-at="2025-09-17T20:53:37 IST" name="test3" finished-at="2025-09-17T20:54:30 IST" duration-ms="53153" status="PASS">
+    <test started-at="2025-10-08T20:28:28 IST" name="Default test" finished-at="2025-10-08T20:28:29 IST" duration-ms="546">
+      <class name="day26DB.Demo10">
+        <test-method signature="testA([Ljava.lang.String;)[pri:0, instance:day26DB.Demo10@6db9f5a4]" started-at="2025-10-08T20:28:29 IST" name="testA" data-provider="getData" finished-at="2025-10-08T20:28:29 IST" duration-ms="17" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[chrome]]>
+                <![CDATA[[Ljava.lang.String;@141e5bef]]>
               </value>
             </param>
           </params>
           <reporter-output>
+            <line>
+              <![CDATA[a1]]>
+            </line>
+            <line>
+              <![CDATA[santhosh]]>
+            </line>
+            <line>
+              <![CDATA[Bangalore]]>
+            </line>
+            <line>
+              <![CDATA[--------]]>
+            </line>
           </reporter-output>
-        </test-method> <!-- test3 -->
-      </class> <!-- day19.Demo4 -->
-    </test> <!-- TestGC -->
-    <test started-at="2025-09-17T20:53:37 IST" name="TestFF" finished-at="2025-09-17T20:54:31 IST" duration-ms="54360">
-      <class name="day19.Demo4">
-        <test-method signature="test3(java.lang.String)[pri:0, instance:day19.Demo4@610f7aa]" started-at="2025-09-17T20:53:37 IST" name="test3" finished-at="2025-09-17T20:54:31 IST" duration-ms="54225" status="PASS">
+        </test-method> <!-- testA -->
+        <test-method signature="testA([Ljava.lang.String;)[pri:0, instance:day26DB.Demo10@6db9f5a4]" started-at="2025-10-08T20:28:29 IST" name="testA" data-provider="getData" finished-at="2025-10-08T20:28:29 IST" duration-ms="5" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[firefox]]>
+                <![CDATA[[Ljava.lang.String;@a4add54]]>
               </value>
             </param>
           </params>
           <reporter-output>
+            <line>
+              <![CDATA[a2]]>
+            </line>
+            <line>
+              <![CDATA[preethu]]>
+            </line>
+            <line>
+              <![CDATA[mysuru]]>
+            </line>
+            <line>
+              <![CDATA[--------]]>
+            </line>
           </reporter-output>
-        </test-method> <!-- test3 -->
-      </class> <!-- day19.Demo4 -->
-    </test> <!-- TestFF -->
-  </suite> <!-- Suite -->
+        </test-method> <!-- testA -->
+      </class> <!-- day26DB.Demo10 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>
